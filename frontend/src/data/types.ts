@@ -19,6 +19,7 @@ export type ModuleMeta = {
   actionTargets: Record<string, string>
   hold?: { action: string; source: string; match_field: string; source_status: string; message: string } | null
   metrics: string[]
+  filters?: string[]
 }
 
 export type PageResult = {
